@@ -1,0 +1,15 @@
+{
+  "name": "editor-videos-maestria",
+  "description": "Editor de Videos · Código MaestrIA",
+  "owner": {
+    "name": "Código MaestrIA"
+  },
+  "plugins": [
+    {
+      "name": "editor-videos-maestria",
+      "displayName": "Editor de Videos · Código MaestrIA",
+      "source": "./",
+      "description": "Copia el estilo de un reel y edita tus videos con él, con el Estilo Maestria incluido"
+    }
+  ]
+}

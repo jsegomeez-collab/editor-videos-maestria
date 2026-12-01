@@ -1,0 +1,17 @@
+{
+  "name": "editor-videos-maestria",
+  "displayName": "Editor de Videos · Código MaestrIA",
+  "description": "Copia el estilo de edición de un reel y edita tus videos con él: corta silencios, subtítulos palabra a palabra y gráficos animados con HyperFrames. Incluye el Estilo Maestria",
+  "version": "1.0.0",
+  "author": {
+    "name": "Código MaestrIA"
+  },
+  "keywords": [
+    "video",
+    "edición",
+    "reels",
+    "subtítulos",
+    "hyperframes",
+    "español"
+  ]
+}
